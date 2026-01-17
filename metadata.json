@@ -1,0 +1,5 @@
+{
+  "name": "Cracowtune",
+  "description": "A modern, local-first music player web application. Upload your audio files, organize them into playlists, and enjoy seamless playback with a beautiful dark-mode interface.",
+  "requestFramePermissions": []
+}
